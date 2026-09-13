@@ -1,39 +1,362 @@
-Hi 👋, I'm Anushka Chaudhary
+# Hi 👋, I'm Anushka Chaudhary
 
-AI/ML • Data Science • MERN Stack • React Native •
+### Software Engineer | Full-Stack Developer | AI/ML Enthusiast
 
+🎓 B.Tech CSE Student at MMMUT, India
 
-          
-🚀 About Me
-
-🎓 B.Tech CSE student at MMMUT
-
-🧑‍💻 MERN & React Native Developer
-
-🤖 AI/ML enthusiast — building ML models & automation tools
-
-📱 Developed apps, IoT systems, ML models & full-stack projects
-
-👨‍🏫 Member of FLUX (FLUX)
-
-🎥 Creating content on tech, AI, and development @AnushkaChaudhary
-
-🔥 Featured Projects
-
-🌾 Farm Connect
-
-A modern agriculture marketplace connecting farmers with buyers.
-
-🔗 Live: https://farmconnect-alpha.vercel.app/
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Couchbase](https://img.shields.io/badge/Couchbase-EA2328?style=for-the-badge&logo=couchbase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Affinity Photo](https://img.shields.io/badge/affinityphoto-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Fastlane](https://img.shields.io/badge/fastlane-%2382bd4e.svg?style=for-the-badge&logo=fastlane&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Uber](https://img.shields.io/badge/Uber-%23000000.svg?style=for-the-badge&logo=Uber&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![CodeCov](https://img.shields.io/badge/codecov-%23ff0077.svg?style=for-the-badge&logo=codecov&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Anushka157-cha&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Anushka157-cha&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Anushka157-cha&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build **full-stack applications, backend systems, and AI-powered solutions** with a focus on clean architecture, scalability, reliability, and real-world problem solving.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Anushka157-cha&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 About Me
+
+- 🎓 B.Tech CSE student at **MMMUT**
+- 💻 Full-Stack Developer building modern web applications
+- ⚙️ Interested in **Backend Engineering & Distributed Systems**
+- 🧠 Practicing **Data Structures & Algorithms**
+- 🏗️ Exploring **System Design, Scalability & Cloud Architecture**
+- 🤖 Building AI/ML-powered applications and intelligent automation systems
+- 🔐 Interested in secure applications, authentication and authorization
+- 🐳 Working with Docker, CI/CD and cloud deployments
+- 🏆 Hackathon participant, finalist and project builder
+- 🎥 Creating content around technology, AI and software development
+
+---
+
+# 🛠️ Tech Stack
+
+## 💻 Programming Languages
+
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+</p>
+
+## 🧠 Computer Science
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- Computer Architecture
+- Software Engineering
+
+## 🏗️ System Design & Backend Concepts
+
+- System Design
+- Distributed Systems
+- Microservices Architecture
+- REST API Design
+- Database Design
+- Authentication & Authorization
+- JWT & RBAC
+- Caching
+- Message Queues
+- Asynchronous Processing
+- Scalability
+- Reliability
+- Fault Tolerance
+- Load Balancing
+- Service-to-Service Communication
+
+## 🌐 Frontend
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
+
+## ⚙️ Backend
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge"/>
+</p>
+
+## 🗄️ Databases & Storage
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+</p>
+
+## 🤖 AI / Machine Learning
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+</p>
+
+- Machine Learning
+- Deep Learning
+- Explainable AI (XAI)
+- Model Evaluation
+- Data Preprocessing
+- Feature Engineering
+- Computer Vision
+
+## ☁️ Cloud & DevOps
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</p>
+
+- Docker
+- CI/CD
+- Cloud Deployment
+- Monitoring
+- Observability
+- Logging
+
+## 🔧 Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>
+
+---
+
+# 🔥 Featured Projects
+
+## 🚨 APIR — Autonomous Production Incident Resolver
+
+> AI-assisted production incident detection, Root Cause Analysis and automated remediation system.
+
+APIR is designed to help engineers detect, diagnose and respond to production incidents in distributed applications.
+
+### ✨ Key Features
+
+- 📊 Anomaly Detection
+- 🔍 Incident Fingerprinting
+- 🧠 Root Cause Analysis
+- 🕸️ Service Dependency Analysis
+- 💥 Blast Radius Analysis
+- 🤖 Automated Remediation Policies
+- 🔄 Rollback Support
+- 📈 Operational Analytics
+- 📡 Prometheus Monitoring
+- 📊 Grafana Dashboards
+- ⚡ Redis-based processing
+- 🐳 Dockerized services
+- 🧪 Automated Testing
+
+### 🏗️ Architecture
+
+```text
+                    ┌─────────────────────┐
+                    │     Monitoring      │
+                    │ Prometheus / Metrics│
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │   Anomaly Detector  │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │ Incident Fingerprint│
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │      RCA Engine     │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │   Blast Radius      │
+                    │      Analysis       │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │ Remediation Engine  │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │ Rollback / Recovery │
+                    └─────────────────────┘
+🧪 Testing
+27/27 tests passing
+🛠️ Tech Stack
+
+Python FastAPI PostgreSQL Redis Docker Prometheus Grafana
+
+⚡ Nova — Team Productivity Platform
+
+A modern full-stack productivity platform for managing projects, tasks and team workflows.
+
+✨ Features
+📋 Kanban Board
+📝 Task Management
+🔎 Search
+🎯 Filtering
+↕️ Sorting
+📂 Task Details
+🔐 Authentication
+🌐 REST API
+🗄️ Database Integration
+📱 Responsive UI
+🛠️ Tech Stack
+
+Next.js React TypeScript PostgreSQL REST API
+
+🎯 Engineering Focus
+Component-based architecture
+API-driven frontend
+Relational database design
+Responsive UI
+Reusable components
+Clean application structure
+
+🔗 Repository: Nova
+
+⚙️ Internal Developer Platform
+
+A developer platform designed to simplify service management, deployment workflows and access control.
+
+✨ Features
+🔐 JWT Authentication
+👥 Role-Based Access Control
+🧩 Service Registry
+🚀 Deployment Workflow
+📊 Deployment Status Tracking
+🚩 Feature Flags
+📝 Audit Logs
+⚡ Redis
+🔄 BullMQ Background Jobs
+🧪 Automated Testing
+🔁 CI/CD
+🛠️ Tech Stack
+
+React TypeScript NestJS PostgreSQL Redis BullMQ Docker
+
+🎯 Engineering Concepts
+RBAC
+Asynchronous Processing
+Background Jobs
+Caching
+API Design
+Database Design
+Deployment Workflows
+Auditability
+🌾 FarmConnect
+
+A modern agriculture marketplace connecting farmers with buyers and agricultural services.
+
+✨ Features
+👨‍🌾 Farmer-focused workflows
+🛒 Marketplace
+📦 Product Listings
+🔎 Product Discovery
+🏷️ Listing Management
+📱 Responsive Interface
+
+🔗 Live Demo: FarmConnect
+
+🧬 SIPaKMeD-XAI
+
+Explainable AI pipeline for cervical cell classification.
+
+🔬 Key Components
+EfficientNetB3
+Grad-CAM
+SHAP
+Attention Rollout
+Morphological Feature Extraction
+BioGPT-based Narrative Generation
+🎯 Pipeline
+Input Cell Image
+       ↓
+Image Preprocessing
+       ↓
+EfficientNetB3
+       ↓
+Prediction
+       ↓
+┌───────────────┬────────────────┐
+│ Grad-CAM      │ SHAP           │
+│ Attention     │ Explainability │
+└───────────────┴────────────────┘
+       ↓
+Morphological Features
+       ↓
+BioGPT
+       ↓
+Human-readable Explanation
+🧠 DSA & Problem Solving
+
+I regularly practice algorithmic problem solving with a focus on:
+
+Arrays
+Strings
+Hashing
+Sliding Window
+Two Pointers
+Binary Search
+Stack & Queue
+Linked Lists
+Trees
+Graphs
+Greedy Algorithms
+Dynamic Programming
+Recursion & Backtracking
+Sorting & Searching
+Competitive Programming
+💻 LeetCode
+🏆 CodeChef
+🔵 Codeforces
+🏆 Achievements
+🥇 Hackathon Winner
+🏅 Smart India Hackathon — Internal Rank #5
+🏆 HackWithUP — Finalist
+🏆 IIT Bombay Techfest — Finalist
+📜 AWS Cloud Certification
+📊 GitHub Statistics
+<div align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Anushka157-cha&show_icons=true&theme=github_dark&hide_border=true" height="170"/> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Anushka157-cha&theme=github-dark&hide_border=true" height="170"/> </div>
+📈 Contribution Graph
+<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anushka157-cha&theme=github-compact&hide_border=true"/> </div>
+📚 Currently Learning
+Advanced Data Structures & Algorithms
+System Design
+Distributed Systems
+Backend Architecture
+Cloud Computing
+AI/ML Engineering
+Production-grade Software Development
+🎯 Career Interests
+Software Engineering
+Full-Stack Development
+Backend Engineering
+AI/ML Engineering
+Distributed Systems
+Cloud & DevOps
+System Design
+📫 Connect With Me
+<p align="left"> <a href="https://github.com/Anushka157-cha"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a> <a href="https://www.linkedin.com/in/anushka-chaudhary-2b371b316/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> <a href="https://leetcode.com/u/Anushka123-5/"> <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/> </a> <a href="https://www.codechef.com/users/public_tub_56"> <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/> </a> </p>
