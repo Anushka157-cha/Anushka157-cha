@@ -1,3 +1,12 @@
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101B3D,50:4936A8,100:38D9F5&height=220&section=header&text=Hello%20World,%20I'm%20Anushka!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Backend%20Engineering&descAlignY=58&descSize=15" width="100%" />
+
+</div>
+
+
+
 # Hi 👋, I'm Anushka Chaudhary
 
 ### Software Engineer | Full-Stack Developer | AI/ML Enthusiast
