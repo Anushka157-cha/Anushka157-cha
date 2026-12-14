@@ -211,7 +211,6 @@
 |---|---|
 | **LeetCode** | 529 solved (228 Easy · 257 Medium · 44 Hard) · 191 active days in the past year · 35-day max streak |
 | **CodeChef** | 2★ (Div 3) · rating 1521 · highest 1536 |
-| **Codeforces** | [LogicBender085](https://codeforces.com/profile/LogicBender085) |
 
 ---
 
