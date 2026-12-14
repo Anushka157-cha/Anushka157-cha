@@ -1,7 +1,10 @@
 <!-- ================= HEADER BANNER ================= -->
-<h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hello%20World%2C%20I'm%20Anushka!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%26%20Full-Stack%20Developer%20%7C%20Microservices%20%26%20Observability%20%7C%20Applied%20ML&descSize=16&descAlignY=58" width="100%" />
-</h1>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101B3D,50:4936A8,100:38D9F5&height=220&section=header&text=Hello%20World,%20I'm%20Anushka!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Backend%20Engineering&descAlignY=58&descSize=15" width="100%" />
+
+</div>
+
 
 <p align="center">
   <a href="https://git.io/typing-svg">
