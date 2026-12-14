@@ -33,7 +33,7 @@
 - 🌱 B.Tech **CSE** student at **MMMUT, Gorakhpur** (2024–2028) · CGPA **8.4**
 - 👩‍💻 I build **reliable, well-tested backend systems**: async queues, caching, access control and observability
 - 🚀 Shipped features for a live platform with **5,000+ users** and built an explainable medical-imaging model (**97% accuracy, 98% ROC-AUC**)
-- 💡 Interests: **Backend Engineering · Microservices · Observability · Applied ML**
+- 💡 Interests: ** FullStack and Backend Engineering · Microservices · Observability · Applied ML**
 - 🧠 **529 LeetCode problems** (257 Medium, 44 Hard) · 2★ on CodeChef
 - 🤝 **AI/ML Lead** @ FLUX, MMMUT (500+ member community) · **Merged PR** in TaskFlow
 - 📚 Currently learning: **System Design · Distributed Systems · Cloud Deployment**
