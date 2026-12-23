@@ -188,16 +188,20 @@
 
 ## 📈 GitHub Snapshot
 
+<!-- Existing GitHub Stats cards -->
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Anushka157-cha&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anushka157-cha&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 </p>
 
+## 📅 GitHub Contribution Calendar
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anushka157-cha&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img src="https://ghchart.rshah.org/Anushka157-cha" alt="GitHub Contribution Graph" width="100%" />
 </p>
 
 ---
+
 
 ## 🧮 LeetCode & Competitive Programming
 
