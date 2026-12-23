@@ -194,12 +194,6 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anushka157-cha&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 </p>
 
-## 📅 GitHub Contribution Calendar
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/Anushka157-cha" alt="GitHub Contribution Graph" width="100%" />
-</p>
-
 ---
 
 
