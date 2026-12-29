@@ -184,7 +184,6 @@
 | 🎓 | **Infosys Springboard**: Pragati: Path to Future, Cohort 9 |
 | 🛠️ | **Organizing team**: Hacktoberfest × ByteBrawl (FLUX, MMMUT) |
 
----
 
 ## 📈 GitHub Snapshot
 
@@ -194,7 +193,16 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anushka157-cha&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 </p>
 
----
+<!-- Total Contributions & Streak Stats -->
+<p align="center">
+  <img src="https://demolab.com" alt="GitHub Streak" />
+</p>
+
+<!-- Full Year Contribution Calendar -->
+<p align="center">
+  <img src="https://rshah.org" alt="Anushka's GitHub Contribution Graph" width="95%" />
+</p>
+
 
 
 ## 🧮 LeetCode & Competitive Programming
