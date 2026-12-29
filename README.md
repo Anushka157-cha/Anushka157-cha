@@ -184,7 +184,6 @@
 | 🎓 | **Infosys Springboard**: Pragati: Path to Future, Cohort 9 |
 | 🛠️ | **Organizing team**: Hacktoberfest × ByteBrawl (FLUX, MMMUT) |
 
-
 ## 📈 GitHub Snapshot
 
 <p align="center">
