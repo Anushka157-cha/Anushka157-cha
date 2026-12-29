@@ -187,15 +187,15 @@
 
 ## 📈 GitHub Snapshot
 
-<!-- Existing GitHub Stats cards -->
+<!-- GitHub Stats & Top Languages -->
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Anushka157-cha&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anushka157-cha&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="170" src="https://vercel.app" alt="GitHub Stats" />
+  <img height="170" src="https://vercel.app" alt="Top Languages" />
 </p>
 
 <!-- Total Contributions & Streak Stats -->
 <p align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
+  <img src="https://vercel.app" alt="GitHub Streak" />
 </p>
 
 <!-- Full Year Contribution Calendar -->
