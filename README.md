@@ -187,22 +187,18 @@
 
 ## 📈 GitHub Snapshot
 
-<!-- GitHub Stats & Top Languages -->
 <p align="center">
   <img height="170" src="https://vercel.app" alt="GitHub Stats" />
   <img height="170" src="https://vercel.app" alt="Top Languages" />
 </p>
 
-<!-- Total Contributions & Streak Stats -->
 <p align="center">
-  <img src="https://vercel.app" alt="GitHub Streak" />
+  <img src="https://demolab.com" alt="GitHub Streak" />
 </p>
 
-<!-- Full Year Contribution Calendar -->
 <p align="center">
-  <img src="https://rshah.org" alt="Anushka's GitHub Contribution Graph" width="95%" />
+  <img src="https://vercel.app" alt="Anushka's Contribution Graph" width="95%" />
 </p>
-
 
 
 ## 🧮 LeetCode & Competitive Programming
