@@ -34,7 +34,7 @@
 - 👩‍💻 I build reliable, well-tested backend systems: async queues, caching, access control and observability
 - 🚀 Shipped features for a live platform with 5,000+ users and built an explainable medical-imaging model (97% accuracy, 98% ROC-AUC)
 - 💡 Interests:  FullStack and Backend Engineering · Microservices · Observability · AI/ML
-- 🧠 541 LeetCode problem (257 Medium, 44 Hard) · 2★ on CodeChef
+- 🧠 541 LeetCode problem (257 Medium, 44 Hard) · 3★ on CodeChef
 - 🤝 AI/ML Lead @ FLUX, MMMUT (500+ member community) · Merged PR in TaskFlow
 - 📚 Currently learning: System Design · Distributed Systems · Cloud Deployment
 
@@ -210,7 +210,7 @@
 | Platform | Stats |
 |---|---|
 | **LeetCode** | 541 solved (228 Easy · 257 Medium · 44 Hard) · 191 active days in the past year · 35-day max streak |
-| **CodeChef** | 2★ (Div 3) · rating 1560 · highest 1536 |
+| **CodeChef** | 3* Star · rating 1611 |
 
 ---
 
