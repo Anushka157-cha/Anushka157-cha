@@ -22,7 +22,7 @@
   <a href="https://github.com/Anushka157-cha"><img src="https://img.shields.io/badge/GitHub-Anushka157--cha-181717?style=for-the-badge&logo=github" /></a>
   <a href="https://www.linkedin.com/in/anushka-chaudhary-2b371b316/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://leetcode.com/u/Anushka123-5/"><img src="https://img.shields.io/badge/LeetCode-547%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
-  <a href="https://www.codechef.com/users/public_tub_56"><img src="https://img.shields.io/badge/CodeChef-3★%20·%201521-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
+  <a href="https://www.codechef.com/users/public_tub_56"><img src="https://img.shields.io/badge/CodeChef-3★%20·%201611-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
   <a href="mailto:chaudharyanushka085@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
