@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Backend+%26+Full+Stack+Developer+%F0%9F%92%BB;Queues+%C2%B7+Caching+%C2%B7+Observability+%E2%9A%99%EF%B8%8F;529%2B+LeetCode+Problems+Solved+%F0%9F%A7%A0;Merged+Open+Source+PR+in+TaskFlow+%F0%9F%A4%9D;Open+to+SDE+%26+Backend+Internships+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Backend+%26+Full+Stack+Developer+%F0%9F%92%BB;Queues+%C2%B7+Caching+%C2%B7+Observability+%E2%9A%99%EF%B8%8F;547%2B+LeetCode+Problems+Solved+%F0%9F%A7%A0;Merged+Open+Source+PR+in+TaskFlow+%F0%9F%A4%9D;Open+to+SDE+%26+Backend+Internships+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -21,8 +21,8 @@
 <p align="center">
   <a href="https://github.com/Anushka157-cha"><img src="https://img.shields.io/badge/GitHub-Anushka157--cha-181717?style=for-the-badge&logo=github" /></a>
   <a href="https://www.linkedin.com/in/anushka-chaudhary-2b371b316/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/Anushka123-5/"><img src="https://img.shields.io/badge/LeetCode-529%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
-  <a href="https://www.codechef.com/users/public_tub_56"><img src="https://img.shields.io/badge/CodeChef-2★%20·%201521-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/Anushka123-5/"><img src="https://img.shields.io/badge/LeetCode-547%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
+  <a href="https://www.codechef.com/users/public_tub_56"><img src="https://img.shields.io/badge/CodeChef-3★%20·%201521-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
   <a href="mailto:chaudharyanushka085@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -34,7 +34,7 @@
 - 👩‍💻 I build reliable, well-tested backend systems: async queues, caching, access control and observability
 - 🚀 Shipped features for a live platform with 5,000+ users and built an explainable medical-imaging model (97% accuracy, 98% ROC-AUC)
 - 💡 Interests:  FullStack and Backend Engineering · Microservices · Observability · AI/ML
-- 🧠 541 LeetCode problem (257 Medium, 44 Hard) · 3★ on CodeChef
+- 🧠 547 LeetCode problem (257 Medium, 44 Hard) · 3★ on CodeChef
 - 🤝 AI/ML Lead @ FLUX, MMMUT (500+ member community) · Merged PR in TaskFlow
 - 📚 Currently learning: System Design · Distributed Systems · Cloud Deployment
 
